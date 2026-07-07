@@ -21,6 +21,7 @@ const MAPPING = {
   'graduationcap.fill': 'school',
   'envelope.fill': 'email',
   'phone.fill': 'phone',
+  'arrow.up.forward.square': 'open-in-new',
 } as IconMapping;
 
 /**

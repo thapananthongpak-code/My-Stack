@@ -11,9 +11,9 @@ const path = require("path");
 const readline = require("readline");
 
 const root = process.cwd();
-const oldDirs = ["app", "components", "hooks", "constants", "scripts"];
+const oldDirs = ["src/app", "src/components", "src/hooks", "src/constants", "scripts"];
 const exampleDir = "app-example";
-const newAppDir = "app";
+const newAppDir = "src/app";
 const exampleDirPath = path.join(root, exampleDir);
 
 const indexContent = `import { Text, View } from "react-native";
